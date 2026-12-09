@@ -3,27 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Timothy: an intelligent back office for world missions</title>
-<meta name="description" content="Timothy is an intelligent back office for missionaries and the people who send them. Open source, runs where you say, and never takes a cut of a gift. Multiplication, not addition.">
+<title>Timothy: a helper for every missionary</title>
+<meta name="description" content="Tim keeps a missionary's books, receipts, reports, and deadlines, so they get more days in the field. Just ask from a phone. Code counts every dollar, and a person says yes. Open source, and Tim takes nothing out of any gift.">
 
 <meta property="og:type" content="website">
-<meta property="og:title" content="Timothy: an intelligent back office for world missions">
-<meta property="og:description" content="Multiplication, not addition. The field grows without the office growing with it. Open source; never holds funds; takes no cut of the gift.">
+<meta property="og:title" content="Timothy: a helper for every missionary">
+<meta property="og:description" content="More days in the field. Just ask from a phone; code counts every dollar; a person says yes. Open source, and Tim takes nothing out of any gift.">
 <meta property="og:image" content="https://asktimothy.org/og-image.png">
 <meta property="og:url" content="https://asktimothy.org">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Timothy: an intelligent back office for world missions">
-<meta name="twitter:description" content="Multiplication, not addition. Open source; never holds funds; takes no cut of the gift.">
+<meta name="twitter:title" content="Timothy: a helper for every missionary">
+<meta name="twitter:description" content="More days in the field. Open source, and Tim takes nothing out of any gift.">
 <meta name="twitter:image" content="https://asktimothy.org/og-image.png">
 
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-
 <link rel="stylesheet" href="tokens.css">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -31,194 +29,226 @@
 
 <header class="site">
   <div class="wrap nav">
-    <a class="brand" href="#top">
-      <img src="icon.svg" alt="">
-      Timothy
-    </a>
+    <a class="brand" href="/"><img src="icon.svg" alt="">Timothy</a>
     <nav class="nav-links">
-      <a href="#what" class="hide-mobile">What Tim is</a>
-      <a href="#does" class="hide-mobile">What he does</a>
-      <a href="#how" class="hide-mobile">How it works</a>
-      <a class="btn btn-primary" href="https://github.com/project-timothy" target="_blank" rel="noopener">View on GitHub</a>
+      <a href="/who">Who Tim serves</a>
+      <a href="/built">How it's built</a>
+      <a href="/security">Security</a>
+      <a class="btn btn-primary gh" href="https://github.com/project-timothy" target="_blank" rel="noopener">View on GitHub</a>
     </nav>
   </div>
 </header>
 
-<main id="top">
+<main>
 
   <section class="hero">
+    <img src="img/earth.jpg" alt="" fetchpriority="high">
     <div class="wrap">
-      <div class="badge"><span class="dot"></span> Early, and building in the open</div>
-      <h1>Multiplication,<br>not addition.</h1>
-      <p class="lede">An intelligent back office for world missions, so the field can grow without the office growing with it.</p>
-      <div class="ctas">
-        <a class="btn btn-light" href="#what">Meet Tim</a>
-        <a class="btn btn-outline" href="https://github.com/project-timothy" target="_blank" rel="noopener">View the project on GitHub</a>
+      <div class="copy">
+        <div class="kicker">Project Timothy</div>
+        <h1>A helper for every missionary.</h1>
+        <p class="lede">Tim keeps the books, the receipts, the reports, and the deadlines, so the people God sends get more days in the field.</p>
+        <div class="ctas">
+          <a class="btn btn-gold" href="#film">Watch the one-minute film</a>
+          <a class="btn btn-outline" href="#ask">See how it works</a>
+        </div>
+        <p class="fineprint"><span>Open source</span><span>Free to run</span><span>Never holds funds</span><span>Takes nothing out of any gift</span></p>
       </div>
-      <p class="fineprint">Open source · Runs where you say · Never holds funds · Takes no cut of the gift</p>
     </div>
   </section>
 
-  <section id="what">
+  <section class="plain" id="story">
+    <div class="wrap split">
+      <figure><img src="img/desk.jpg" alt="A small office desk before sunrise, with receipts, an open ledger, and a laptop." loading="lazy"></figure>
+      <div class="prose">
+        <div class="kicker">How Tim started</div>
+        <h2>It started with my company's books.</h2>
+        <p class="lead">In January 2026 I set out to take the back office of my own engineering company off my desk. AI and I built an engine. By June, AI was doing the job I was doing.</p>
+        <p>Code counts every dollar. AI does the work on top of it: the receipts, the bills, the month-end close. I say yes. It has kept the company's books every night since.</p>
+        <p>Then I watched my son, my daughter-in-law, and missionary friends of ours carry the same paperwork overseas, on top of the work they were sent to do. Receipts in another currency. Reports for the people who send them. Visa renewals. Thank-you letters. That's where Tim came from.</p>
+        <p class="signed"><strong>Derrick Meer</strong>, who started Project Timothy</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="days">
+    <img src="img/andes.jpg" alt="" loading="lazy">
+    <div class="wrap">
+      <div class="copy">
+        <div class="kicker">Why it matters</div>
+        <h2>More days in the field.</h2>
+        <div class="big-num">40 to 70 hours</div>
+        <p class="lede">a month of paperwork on the field, by the agencies' own estimates. A quarter to nearly half of a working month.</p>
+        <hr class="rule">
+        <p class="lede"><strong style="color:#fff">Tim's goal: give half of it back.</strong> Those hours go to people, to language, to the church, and to rest.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="plain" id="ask">
+    <div class="wrap split flip">
+      <div class="chat" aria-label="A sample conversation with Tim">
+        <div class="bubble you">Just paid 85 soles for the bus to Cusco for the team.</div>
+        <div class="bubble tim"><div class="who"><span class="dot"></span>Tim</div>Got it: 85.00 soles, about $22.70, bus fare for the team trip. Want to add the ticket photo now or later?</div>
+        <div class="bubble you">What's waiting on me?</div>
+        <div class="bubble tim"><div class="who"><span class="dot"></span>Tim</div>One thing. Your November report is ready to read. Everything ties to the bank. Say yes and it goes to your overseer.</div>
+        <p class="chat-caption">A sample of how a conversation with Tim reads.</p>
+      </div>
+      <div>
+        <div class="kicker">Just ask</div>
+        <h2>One place to ask. Nothing to learn.</h2>
+        <p style="font-size:19px">Receipts, miles, taxes, thank-you letters, the month's report. A missionary says what happened, in their own words, from a phone or a computer. Tim keeps the record and says what's next.</p>
+        <p style="font-size:19px;color:var(--tm-text-2)">There's nothing to install, no screens to learn, and no categories to memorize. Tim asks a question when he needs one, and only then.</p>
+        <figure style="margin:28px 0 0"><img src="img/receipt.jpg" alt="A missionary photographs a paper receipt with his phone at a market cafe table." loading="lazy" style="border-radius:var(--tm-radius-card)"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="plain alt" id="friend">
+    <div class="wrap">
+      <div class="head">
+        <div class="kicker">A trusted friend</div>
+        <h2>Tim listens. Code counts. You say yes.</h2>
+        <p>Tim is friendly and patient, and he's careful in the places where care matters. The AI talks; the arithmetic and the permissions belong to plain code that anyone can read.</p>
+      </div>
+      <div class="steps">
+        <div class="step"><div class="n">1</div><h3>Tim listens.</h3><p>Say what happened, in your own words. A photo of a receipt, a sentence about a trip, a question about the month.</p></div>
+        <div class="step"><div class="n">2</div><h3>Code counts.</h3><p>To the penny, in any currency. The AI never invents a number and never writes to the books on its own.</p></div>
+        <div class="step"><div class="n">3</div><h3>You say yes.</h3><p>Then it's final. Every entry, report, and approval waits for the right person's yes.</p></div>
+      </div>
+      <p class="note"><strong>Each ministry sets its own dollar line.</strong> At or under it, the person's word decides. Above it, the approver the ministry names says yes with Face ID or a fingerprint. Money never moves through Tim; a person releases it.</p>
+    </div>
+  </section>
+
+  <section class="plain" id="film">
     <div class="wrap narrow">
-      <div class="eyebrow">What Tim is</div>
-      <p class="big">Tim is an intelligent back office for world missions: software that does the administrative work of a sending organization, for the missionary and for headquarters, and speaks with people in plain language. Not a person, and not a portal. A colleague who never sleeps and never forgets.</p>
-      <p class="big">He keeps the books, receipts, reports, filings, and policies current on his own, and brings each person one short brief with the one decision for today.</p>
-      <p class="big strong">A missionary's hours go to the field. The sender's hours go to sending more workers.</p>
-      <p class="charge">"Be the missionary's helper: carry the practical work faithfully, so the missionary is free to preach the good news, to pray, and to steward the money well."<span class="cite">Tim's charge</span></p>
+      <div class="head center">
+        <div class="kicker">Meet Tim</div>
+        <h2>First light.</h2>
+        <p>One minute with a missionary family and the helper that works through the night beside them.</p>
+      </div>
+      <div class="film">
+        <video controls preload="none" playsinline poster="media/first-light.jpg">
+          <source src="media/first-light.mp4" type="video/mp4">
+        </video>
+      </div>
+      <p class="film-caption">Piano: the Salamander Grand Piano, recorded by Alexander Holm, used under the Creative Commons Attribution 3.0 license.</p>
     </div>
   </section>
 
-  <hr class="hairline">
-
-  <section id="hours" class="tight">
+  <section class="plain alt" id="today">
     <div class="wrap">
-      <div class="section-head">
-        <div class="eyebrow">Where the hours go today</div>
-        <h2>One third of a career is the floor.</h2>
-        <p>Nobody in missions measures time on task, so these are the anchors that exist: agency data, the retention studies, and the missionaries' own accounts.</p>
+      <div class="head">
+        <div class="kicker">Where Tim is</div>
+        <h2>What works today. What comes next.</h2>
+        <p>Tim is early, and he's real. Everything under Today runs on the code that's public now.</p>
       </div>
-      <div class="stats">
-        <div class="stat">
-          <div class="num">40 to 70 hours</div>
-          <p>a month of administration on the field: receipts, currency, reports, forms, renewals, claims. A quarter to nearly half of a working month.</p>
-        </div>
-        <div class="stat">
-          <div class="num">22% of a career</div>
-          <p>spent raising the budget on a four-years-on, one-off cycle. On itineration the administration is the job: 40 to 70 hours a month booking services, up to 260 for an independent family.</p>
-        </div>
-        <div class="stat">
-          <div class="num">5.1% a year</div>
-          <p>leave the field, and 71% of that is preventable. Two thirds of returning missionaries name discomfort raising money; half name low support.</p>
-        </div>
-        <div class="stat">
-          <div class="num">42%</div>
-          <p>of the world's people have no access to the gospel. 202 million of them belong to 2,085 people groups with no church, no missionary, and no known believer.</p>
-        </div>
-      </div>
-      <p class="sources">Sources: ReMAP I (World Evangelical Alliance, 453 agencies); the 2017 survey of 745 former missionaries (Sears, 2023); Wycliffe and agency itineration guides; the 2026 Gospel Access Summit. Hour ranges are agency data, three independent anchors.</p>
-    </div>
-  </section>
-
-  <hr class="hairline">
-
-  <section id="multiply">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="eyebrow">Multiplication, not addition</div>
-        <h2>Ministry scales. The office does not.</h2>
-      </div>
-      <div class="two-col">
-        <div>
-          <h3 class="colhead">What changed</h3>
-          <ul class="leads">
-            <li><strong>Genius-level intelligence is now on staff.</strong> Reading, drafting, checking, and explaining, at the cost of a utility, for every missionary family and every desk.</li>
-            <li><strong>Routine work now runs as a system.</strong> Books, receipts, filings, renewals, and reminders run end to end every night, and a person is asked only when a decision is needed.</li>
-            <li><strong>Put together, ministry scales and the office does not.</strong> The same small team at headquarters can carry ten missionary families or four thousand.</li>
+      <div class="two">
+        <div class="list-card">
+          <h3>Today <span class="tag today">Working</span></h3>
+          <ul class="ticks">
+            <li>Receipts from a photo<span>Tim reads the paper and asks only what it doesn't say.</span></li>
+            <li>Miles driven<span>Trips logged from the phone, kept for the tax year.</span></li>
+            <li>A month in a sentence<span>What came in, what went out, and what needs a look.</span></li>
+            <li>Yes by word or Face ID<span>The ministry's dollar line decides which.</span></li>
+            <li>Who gave, and who to thank<span>Read from the sending office's giving file.</span></li>
+            <li>The tax picture<span>A missionary's year gathered into one packet for their tax preparer.</span></li>
           </ul>
         </div>
-        <div>
-          <h3 class="colhead">The arithmetic</h3>
-          <ul class="leads">
-            <li><strong>Addition.</strong> Every worker sent adds a worker's paperwork. Headquarters grows with the field, and the field waits on headquarters.</li>
-            <li><strong>Multiplication.</strong> Every worker sent adds a worker, and nothing else. Tim carries the office, so a thousand new workers arrive without a thousand new back offices.</li>
-            <li><strong>The measure.</strong> Hours given back to the field, deadlines never missed, and how fast a new missionary family is fully running.</li>
+        <div class="list-card">
+          <h3>Next <span class="tag next">Being built</span></h3>
+          <ul class="ticks later">
+            <li>A sending organization's own expense forms<span>Filled from the books, signed by the missionary.</span></li>
+            <li>The whole handbook, read<span>Policies and manuals turned into the rules Tim follows.</span></li>
+            <li>Training and coverage deadlines<span>Weeks early, with the paperwork already gathered.</span></li>
+            <li>Newsletters and video<span>Help telling the story back home.</span></li>
+            <li>Two more helpers<span>One for leaders at the sending office, one for media.</span></li>
           </ul>
         </div>
       </div>
-      <p class="banner">Send people, not paperwork.</p>
     </div>
   </section>
 
-  <hr class="hairline">
-
-  <section id="does">
+  <section class="plain" id="who">
     <div class="wrap">
-      <div class="section-head">
-        <div class="eyebrow">What Tim does</div>
-        <h2>For the missionary, and for the people who send them.</h2>
+      <div class="head">
+        <div class="kicker">Who Tim serves</div>
+        <h2>Three kinds of sender. One helper.</h2>
+        <p>Whoever sends a missionary, Tim fits the way they already work.</p>
       </div>
-      <div class="two-col">
-        <div>
-          <h3 class="colhead">For the missionary</h3>
-          <ul class="leads">
-            <li><strong>Books and receipts.</strong> Every gift, expense, and reimbursement recorded and reconciled, in any currency.</li>
-            <li><strong>Reports and forms.</strong> Quarterlies, requests, and renewals filled from the ledger. The missionary reviews and signs.</li>
-            <li><strong>Deadlines, paperwork already gathered.</strong> Visas, ID papers, tax filings, health coverage enrollments and claims, weeks early.</li>
-            <li><strong>Church communication.</strong> Itinerating missionaries first, supported next, no church inundated.</li>
-            <li><strong>One brief.</strong> What changed, what is due, and the one thing to decide today.</li>
-          </ul>
+      <div class="cards">
+        <a class="card tall" href="/who#on-their-own"><img src="img/house-church.jpg" alt="A house church praying together on a living room floor." loading="lazy"><div class="body"><h3>A missionary on their own</h3><p>Tim keeps the books, the donor thank-yous, and the tax picture for one family with no office behind them.</p><span class="more">For missionaries</span></div></a>
+        <a class="card tall" href="/who#churches"><img src="img/church.jpg" alt="A small white country church at dawn." loading="lazy"><div class="body"><h3>A sending church</h3><p>A missions committee sees each month in plain words, and says yes where its own rules ask it to.</p><span class="more">For churches</span></div></a>
+        <a class="card tall" href="/who#organizations"><img src="img/revival.jpg" alt="A pastor and a missionary pray with an elderly woman at a night tent meeting." loading="lazy"><div class="body"><h3>A sending organization</h3><p>Your forms, your handbook, your approval levels. The office stays the same size as the field grows.</p><span class="more">For sending organizations</span></div></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="plain alt" id="faithful">
+    <div class="wrap">
+      <div class="head">
+        <div class="kicker">Luke 16:10</div>
+        <h2>Faithful in the little things.</h2>
+      </div>
+      <div class="tiles">
+        <div class="tile"><div class="num">Since June</div><h3>Proven on real books</h3><p>The engine under Tim has kept a real company's books every night since June 2026.</p></div>
+        <div class="tile"><div class="num">Yours</div><h3>Your records stay yours</h3><p>A ministry owns every record. Tim's AI is barred from training on them, and the books leave with you if you go.</p></div>
+        <div class="tile"><div class="num">0%</div><h3>Nothing out of any gift</h3><p>Tim never holds funds and takes no percentage of any gift, ever.</p></div>
+      </div>
+      <p class="note">Want the details? <a href="/security"><strong>How Tim keeps records safe</strong></a> and <a href="/built"><strong>how Tim is built and tested</strong></a> are written for the finance and technology people who will ask.</p>
+    </div>
+  </section>
+
+  <section class="plain" id="open">
+    <div class="wrap">
+      <div class="panel">
+        <div class="kicker">Open source, in plain words</div>
+        <h2>The engine is open. You add the cars.</h2>
+        <p style="max-width:62ch">The engine that keeps the books is public, free to use, and it stays open under the GNU Affero General Public License. A sending organization hooks its own forms, handbook, giving file, and reports onto it, or builds a car of its own.</p>
+        <div class="train" aria-label="Tim's engine pulling four cars">
+          <div class="car engine">Tim's engine</div>
+          <div class="car">Your forms</div>
+          <div class="car">Your handbook</div>
+          <div class="car">Your giving file</div>
+          <div class="car">Your reports</div>
+          <div class="car yours">Build your own car</div>
         </div>
-        <div>
-          <h3 class="colhead">For the sender</h3>
-          <ul class="leads">
-            <li><strong>Compliance at four levels.</strong> Federal, state, host country, and local field, checked nightly against a calendar of obligations, evidence attached.</li>
-            <li><strong>Policies that stay current.</strong> Tim reads rule changes and meeting decisions, drafts the policy update, and a person approves it.</li>
-            <li><strong>A back office that does not grow with the count.</strong> Ten missionary families or four thousand, the same nightly run.</li>
-            <li><strong>A nightly audit of his own work,</strong> every finding written down for a person to read.</li>
-          </ul>
+        <div class="tiles four">
+          <div class="tile"><h3>Read it.</h3><p>Anyone can check every line of the engine.</p></div>
+          <div class="tile"><h3>Run it.</h3><p>Free, on your servers or ours.</p></div>
+          <div class="tile"><h3>Change it.</h3><p>Your developers can build on it.</p></div>
+          <div class="tile"><h3>Keep it.</h3><p>No one can take it away.</p></div>
         </div>
       </div>
-      <p class="banner">Tim proposes. A person decides. Money never moves without a human yes.</p>
     </div>
   </section>
 
-  <hr class="hairline">
-
-  <section id="how">
+  <section class="plain alt" id="help">
     <div class="wrap">
-      <div class="section-head">
-        <div class="eyebrow">How it works</div>
-        <h2>Two layers, one voice.</h2>
-      </div>
-      <ul class="leads wide last">
-        <li><strong>Running today.</strong> The engine under Tim runs a real company's back office: books, receipts, approvals, a sealed monthly close, and a nightly audit, unattended since summer 2026.</li>
-        <li><strong>An engine underneath, Tim on top.</strong> The accounting engine does the arithmetic and never invents a number. Tim reads from it, explains, and answers when asked. Any capable model can sit in his seat; none of them touch the books.</li>
-        <li><strong>Runs where you say.</strong> On a server the missionary runs, or one the sending organization owns. A missionary's family finances stay with the missionary, and the same Tim can keep the mission's books beside them, never mixed.</li>
-        <li><strong>Careful by design.</strong> Whoever runs Tim owns every record. Nothing given to Tim trains anyone's model, sensitive locations live in a list the organization keeps, and the sealed room is never read by one.</li>
-        <li><strong>Nothing is replaced.</strong> Tim reads from the systems you already have.</li>
-        <li><strong>Open and shared.</strong> The code is public at github.com/project-timothy, free to run and free to improve. Zero percent of any gift, ever.</li>
-      </ul>
-
-    </div>
-  </section>
-
-  <section id="help" class="tight">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="eyebrow">Get involved</div>
-        <h2>How people can help</h2>
+      <div class="head">
+        <div class="kicker">Get involved</div>
+        <h2>How people can help.</h2>
         <p>Iron sharpens iron. The best ideas win, whoever brings them.</p>
       </div>
-
-      <div class="help-grid">
-        <div class="help-item">
-          <div class="label">Missionaries</div>
-          <p>The listening tour is step one. An hour describing a real month is the most valuable contribution there is.</p>
-        </div>
-        <div class="help-item">
-          <div class="label">Churches &amp; volunteers</div>
-          <p>Hosting. A church with one technically minded member can run Timothy for the missionaries it sends.</p>
-        </div>
-        <div class="help-item">
-          <div class="label">Developers</div>
-          <p>A module, an adapter to a system we have not met yet, a translation, tests against the synthetic missionary family.</p>
-        </div>
-        <div class="help-item">
-          <div class="label">Sending organizations</div>
-          <p>A pilot: blank copies of the forms filed most often, thirty minutes with whoever answers finance questions, ten missionary families for one quarter, and we measure the hours given back to the field.</p>
-        </div>
+      <div class="cards four">
+        <div class="card"><img src="img/table.jpg" alt="A missionary couple at dinner with a local family of three generations." loading="lazy"><div class="body"><h3>Missionaries</h3><p>Tell us about one real month: what you filed, what you chased, what you put off. An hour of that shapes Tim more than anything else.</p></div></div>
+        <div class="card"><img src="img/hq-finance.jpg" alt="Two finance staff at a sending office go over a printed monthly report." loading="lazy"><div class="body"><h3>Sending organizations</h3><p>Try Tim for one season with a handful of missionaries. We measure the hours given back to the field.</p></div></div>
+        <div class="card"><img src="img/board.jpg" alt="A church missions committee listens as one member reads the month's page." loading="lazy"><div class="body"><h3>Churches</h3><p>Host Tim for the missionaries you send. One technically minded member is enough.</p></div></div>
+        <div class="card"><img src="img/developer.jpg" alt="A volunteer developer works at a kitchen table early in the morning." loading="lazy"><div class="body"><h3>Developers</h3><p>Build a car: a form, an adapter to a system we haven't met, a translation, a test.</p></div></div>
       </div>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/project-timothy" target="_blank" rel="noopener">Start on GitHub</a>
+        <a class="btn" style="border-color:var(--tm-rule)" href="/who">Find your part</a>
+      </div>
+    </div>
+  </section>
 
-      <div class="gh-card">
-        <div class="left">
-          <img src="icon.svg" alt="">
-          <div>
-            <div class="name">project-timothy</div>
-            <div class="meta">github.com/project-timothy · AGPL-3.0</div>
-          </div>
-        </div>
-        <a class="btn btn-primary" href="https://github.com/project-timothy" target="_blank" rel="noopener">View on GitHub</a>
+  <section class="band center" id="sent">
+    <img src="img/walk.jpg" alt="" loading="lazy">
+    <div class="wrap">
+      <div class="copy verse">
+        <blockquote>And how shall they preach unless they are sent? As it is written: "How beautiful are the feet of those who preach the gospel of peace, who bring glad tidings of good things!"</blockquote>
+        <cite>Romans 10:15</cite>
       </div>
     </div>
   </section>
@@ -226,17 +256,17 @@
 </main>
 
 <footer>
-  <div class="wrap footer-row">
-    <a class="brand" href="#top">
-      <img src="icon.svg" alt="" style="width:22px;height:22px;">
-      Timothy
-    </a>
-    <div class="footer-links">
-      <a href="https://github.com/project-timothy" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://github.com/project-timothy/giving-network/blob/main/docs/architecture.md" target="_blank" rel="noopener">Architecture</a>
-      <a href="https://github.com/project-timothy/giving-network/blob/main/LICENSE" target="_blank" rel="noopener">License</a>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/"><img src="icon.svg" alt="">Timothy</a>
+        <p class="about">A helper for every missionary. Open source under the GNU Affero General Public License.</p>
+      </div>
+      <div><h4>Tim</h4><ul><li><a href="/#ask">How it works</a></li><li><a href="/#today">Today and next</a></li><li><a href="/#film">The film</a></li></ul></div>
+      <div><h4>For you</h4><ul><li><a href="/who#missionaries">Missionaries</a></li><li><a href="/who#churches">Churches</a></li><li><a href="/who#organizations">Sending organizations</a></li><li><a href="/who#developers">Developers</a></li></ul></div>
+      <div><h4>Trust</h4><ul><li><a href="/security">Security</a></li><li><a href="/built">How it's built</a></li><li><a href="https://github.com/project-timothy/engine" target="_blank" rel="noopener">The engine on GitHub</a></li><li><a href="https://github.com/project-timothy/engine/blob/main/LICENSE" target="_blank" rel="noopener">License</a></li></ul></div>
     </div>
-    <div>&copy; 2026 Project Timothy · AGPL-3.0</div>
+    <div class="footer-base"><span>&copy; 2026 Project Timothy</span><span>Romans 10:15</span></div>
   </div>
 </footer>
 

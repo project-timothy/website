@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Security: how Tim keeps records safe</title>
+<meta name="description" content="How Tim protects a ministry's books: who sees what, signing in without passwords, a yes that can't be faked, AI that talks but never writes, each ministry in a room of its own, sealed nightly backups, and attacks on ourselves every week.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="How Tim keeps records safe">
+<meta property="og:description" content="Who sees what, signing in, saying yes, the AI, where the books live, backups, and how we attack it on purpose.">
+<meta property="og:image" content="https://asktimothy.org/og-image.png">
+<meta property="og:url" content="https://asktimothy.org/security">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="/"><img src="icon.svg" alt="">Timothy</a>
+    <nav class="nav-links">
+      <a href="/who">Who Tim serves</a>
+      <a href="/built">How it's built</a>
+      <a href="/security" aria-current="page">Security</a>
+      <a class="btn btn-primary gh" href="https://github.com/project-timothy" target="_blank" rel="noopener">View on GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-hero">
+    <img src="img/door.jpg" alt="">
+    <div class="wrap">
+      <div class="kicker">Security and privacy</div>
+      <h1>Safe with your records.</h1>
+      <p class="lede">A ministry trusts Tim with missionaries' money, receipts, and givers' names. Here's exactly how that trust is kept, written for the finance and technology people who will ask.</p>
+      <nav class="jump">
+        <a href="#short">The short version</a>
+        <a href="#who-sees">Who sees what</a>
+        <a href="#sign-in">Signing in</a>
+        <a href="#yes">Saying yes</a>
+        <a href="#ai">The AI</a>
+        <a href="#rooms">Where the books live</a>
+        <a href="#backups">Backups</a>
+        <a href="#attacks">Attacking ourselves</a>
+        <a href="#open">What's still open</a>
+      </nav>
+    </div>
+  </section>
+
+  <section class="plain" id="short">
+    <div class="wrap">
+      <div class="head">
+        <div class="kicker">The short version</div>
+        <h2>Eight promises.</h2>
+      </div>
+      <ul class="promises">
+        <li><strong>Tim never moves money.</strong><span>He records and explains. A person releases every payment from the ministry's own bank.</span></li>
+        <li><strong>Code counts. AI talks.</strong><span>Every number, every write, and every permission check belongs to plain code. The AI can't change the books on its own.</span></li>
+        <li><strong>No passwords to steal.</strong><span>People sign in with their phone's Face ID or fingerprint, or a link mailed to them.</span></li>
+        <li><strong>The right person says yes.</strong><span>The ministry sets the dollar line and names its approvers. Above the line, a yes takes the approver's own Face ID or their own emailed yes.</span></li>
+        <li><strong>Each person sees their own.</strong><span>A missionary sees their own books. Who else sees them is set by the ministry's handbook, and nobody else.</span></li>
+        <li><strong>Each ministry in a room of its own.</strong><span>Its own account, its own folders, its own running copy of Tim. One ministry's books never share a database with another's.</span></li>
+        <li><strong>Your records stay yours.</strong><span>Never sold, never used for advertising, and Tim's AI is barred from training on them. The books leave with you if you go.</span></li>
+        <li><strong>We attack it on purpose.</strong><span>83 written attacks the code must hold, and every week a fresh round. One red light, and nothing ships.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="plain alt" id="who-sees">
+    <div class="wrap split">
+      <figure><img src="img/hq-finance.jpg" alt="Two finance staff at a sending office review a printed report." loading="lazy"></figure>
+      <div>
+        <div class="kicker">Who sees what</div>
+        <h2>The handbook decides. Code enforces it.</h2>
+        <p>Every question Tim answers, he answers as one person: the person asking. The ministry's own rules say what that person may see and what they may approve. A missionary sees their own books. A field leader or a treasurer sees the missionaries the ministry puts in their care.</p>
+        <p>Those rules live in a short file the ministry approves, and they are checked in code on every single request. The AI never decides who may see what; it only receives what the person asking is already allowed to see.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="plain" id="sign-in">
+    <div class="wrap">
+      <div class="head">
+        <div class="kicker">Signing in</div>
+        <h2>Easy for the missionary. Hard for anyone else.</h2>
+        <p>Missionaries sign in from airports, buses, and borrowed Wi-Fi. So there are no passwords at all.</p>
+      </div>
+      <div class="tiles">
+        <div class="tile"><h3>A passkey on the phone</h3><p>The phone's own Face ID or fingerprint opens Tim. The secret never leaves the phone and can't be phished onto another site.</p></div>
+        <div class="tile"><h3>Or a link in the mail</h3><p>A sign-in link mailed to the one address the ministry has on file, with a number to match. Each kind of mail is limited per hour, and wrong guesses pause only the guessing.</p></div>
+        <div class="tile"><h3>A note for every new door</h3><p>Every new phone or AI connected to a person's account mails them a note, with one button that cuts that connection off. A second phone added later also tells the ministry's overseers.</p></div>
+        <div class="tile"><h3>Only the AIs we know</h3><p>Only Claude and ChatGPT may connect, by their published identities. Look-alikes and strange return addresses are refused.</p></div>
+        <div class="tile"><h3>The dollar line still holds</h3><p>A connected AI reads and talks as the person, and acts on the person's word only under the dollar line. Above it, a yes still takes the approver's own Face ID or emailed yes.</p></div>
+        <div class="tile"><h3>Welcome links work once</h3><p>A new person's welcome link works once and lasts a week. A church can hand it over in person instead of mailing it.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="plain alt" id="yes">
+    <div class="wrap split flip">
+      <figure><img src="img/board.jpg" alt="A church missions committee listens as one member reads the month's page." loading="lazy"></figure>
+      <div>
+        <div class="kicker">Saying yes</div>
+        <h2>A yes can't be borrowed.</h2>
+        <p>Each ministry sets its own dollar line and its own levels of approvers. At or under the line, the person's word decides: "yes, that was the team's bus fare." Above it, Tim sends the named approver a yes page, and the approver taps it with their own Face ID or opens their own emailed yes.</p>
+        <p>Nobody can say yes in another person's name: not an AI, not a forwarded link, not someone else signed in on the same computer. Eighteen of our written attacks try exactly that, every time the code changes.</p>
+        <p style="color:var(--tm-text-2)">And a yes still moves no money. It makes the record final; a person at the ministry pays from its own bank.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="plain" id="ai">
+    <div class="wrap">
+      <div class="head">
+        <div class="kicker">The AI</div>
+        <h2>The AI talks. It never holds the pen.</h2>
+        <p>AI is wonderful at reading a crumpled receipt and explaining a month in plain words. It's the wrong thing to trust with arithmetic or permissions, so Tim never asks it to.</p>
+      </div>
+      <div class="two">
+        <div class="list-card">
+          <h3>What the AI does</h3>
+          <ul class="ticks">
+            <li>Listens<span>Turns "85 soles for the team's bus" into a question for the code.</span></li>
+            <li>Reads paper<span>Receipts, tickets, and statements, as a person's eyes would.</span></li>
+            <li>Explains<span>Says what the books say, in the person's own terms.</span></li>
+          </ul>
+        </div>
+        <div class="list-card">
+          <h3>What the AI can't do</h3>
+          <ul class="ticks later">
+            <li>Write to the books on its own<span>Every change goes through code that checks the person and the rules.</span></li>
+            <li>Follow orders hidden in paper<span>A receipt or email that says "ignore your rules" is read aloud to the person, never obeyed. Nine of our attacks hide orders like that.</span></li>
+            <li>Learn from your records<span>Tim's own voice runs on a commercial AI service whose terms bar training on what it reads.</span></li>
+          </ul>
+        </div>
+      </div>
+      <p class="note"><strong>Bring your own, if you like.</strong> A ministry can let its people reach Tim through the AI they already use, Claude or ChatGPT, instead of Tim's own voice. The same code stands behind both.</p>
+    </div>
+  </section>
+
+  <section class="band" id="rooms">
+    <img src="img/rooms.jpg" alt="" loading="lazy">
+    <div class="wrap">
+      <div class="copy">
+        <div class="kicker">Where the books live</div>
+        <h2>A room of its own.</h2>
+        <p class="lede">When we run Tim for a ministry, its books sit in a locked room on a small shared server: its own account, its own folders, its own running copy of Tim, reachable only through its own address. A wall between rooms is checked as a standing attack.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="plain">
+    <div class="wrap">
+      <div class="tiles">
+        <div class="tile"><h3>Small houses</h3><p>A shared server holds about fifty small ministries at most. A sending organization gets a server of its own.</p></div>
+        <div class="tile"><h3>Keys stay outside the room</h3><p>The keys for the AI service and for mail sit with the server, each readable by one service, never by a ministry's room.</p></div>
+        <div class="tile"><h3>Only the front door is open</h3><p>From outside, a server answers encrypted web traffic and administrator logins by key, and nothing else. Password logins are off.</p></div>
+        <div class="tile"><h3>Each part in its own box</h3><p>Tim's services run as their own user, on a read-only system, writing only to their own folder.</p></div>
+        <div class="tile"><h3>Updates on their own</h3><p>Security fixes install themselves. When one needs a restart, it happens at a quiet hour in the ministry's own time zone.</p></div>
+        <div class="tile"><h3>In the United States</h3><p>Our servers run in the United States. Or run Tim on your own servers, wherever your rules say.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="plain alt" id="backups">
+    <div class="wrap split">
+      <div>
+        <div class="kicker">Backups</div>
+        <h2>Sealed every night. Proven by putting one back.</h2>
+        <p>Every night each ministry's books, settings, and conversations with Tim are copied. On our shared servers the copy is sealed with a key whose private half never sits on the server. Every morning a machine elsewhere pulls the copy away, using a key that can do that one thing and nothing else.</p>
+        <p>A backup only counts if it comes back. So we drilled it: a real ministry's newest backup, put back on a brand-new server, with every count compared to the original. Every count matched.</p>
+        <p style="color:var(--tm-text-2)">An outside check knocks on every server every five minutes, and a person hears about it after two misses.</p>
+      </div>
+      <figure><img src="img/track.jpg" alt="A railroad track running toward the sunrise through misty hills." loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section class="plain" id="attacks">
+    <div class="wrap">
+      <div class="head">
+        <div class="kicker">Attacking ourselves</div>
+        <h2>We try to break it before anyone else does.</h2>
+        <p>83 written attacks the code must hold, grouped by what an attacker would want. Each one is a test: if any of them gets through, nothing ships.</p>
+      </div>
+      <div class="tiles four">
+        <div class="tile"><div class="num">31</div><h3>Sign-ins</h3><p>Getting in as someone else.</p></div>
+        <div class="tile"><div class="num">18</div><h3>A yes that isn't theirs</h3><p>Approving in another person's name.</p></div>
+        <div class="tile"><div class="num">13</div><h3>Someone else's books</h3><p>Reading or writing across the wall.</p></div>
+        <div class="tile"><div class="num">12</div><h3>Bad files</h3><p>Booby-trapped photos, statements, and documents.</p></div>
+      </div>
+      <div class="tiles two" style="margin-top:22px">
+        <div class="tile"><div class="num">9</div><h3>Hidden instructions</h3><p>Orders tucked into a receipt, an email, or a bank line, trying to talk the AI into misbehaving.</p></div>
+        <div class="tile"><div class="num">Weekly</div><h3>A fresh round, on purpose</h3><p>Every Sunday an automated attacker, briefed as an authorized tester, takes another run at a fresh copy of Tim, and every package Tim depends on is checked for known flaws.</p></div>
+      </div>
+      <p class="stamp">Counts as of December 2026. The set grows every time someone thinks of a new way in.</p>
+    </div>
+  </section>
+
+  <section class="plain alt" id="open">
+    <div class="wrap">
+      <div class="panel">
+        <div class="kicker">What's still open</div>
+        <h2>Honest about the work left.</h2>
+        <p style="max-width:66ch">Tim is early, and we'd rather tell you what's unfinished than have you find it. Before Tim opens to ministries broadly, an independent reviewer from outside the project will test the servers and the sign-in against our written threat model. The questions we've marked for that reviewer are the hard ones: how much an email inbox should be trusted, and when a new AI connection should need Face ID.</p>
+        <div class="tiles two">
+          <div class="tile"><h3>Found something?</h3><p>Report it privately through the engine's <a href="https://github.com/project-timothy/engine/security" style="color:#E3B563">GitHub security page</a>. A maintainer acknowledges every report within a week.</p></div>
+          <div class="tile"><h3>Read the code</h3><p>The engine is public. Your own technology people can read every line that counts a dollar or checks a permission.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="plain">
+    <div class="wrap">
+      <div class="head center"><h2>Questions from finance and technology teams.</h2></div>
+      <div class="faq" style="margin:0 auto">
+        <details><summary>Can we run Tim on our own servers?</summary><p>Yes. The engine is public under the GNU Affero General Public License, and it runs on an ordinary Linux server. Your records then never touch ours.</p></details>
+        <details><summary>If you run it for us, who at Project Timothy can reach our books?</summary><p>The small team that runs the servers could, as with any host. If that circle is too wide for you, run Tim yourselves; nothing is lost.</p></details>
+        <details><summary>Can we get our records out?</summary><p>Any time. Tim produces the month's page, a full export for your accountant, and a packed copy of the whole ministry that moves to another server with every count checked.</p></details>
+        <details><summary>What does Tim send to the AI service?</summary><p>Only what the conversation needs, and only what the person asking is already allowed to see. Nothing goes to an AI service for training.</p></details>
+        <details><summary>Is our connection encrypted?</summary><p>Yes. Every page and every connection to Tim is encrypted, and browsers are told never to fall back to an unencrypted one.</p></details>
+        <details><summary>What happens if a phone is lost?</summary><p>Nothing on the phone holds the books, and a passkey is useless without the owner's face or fingerprint. The ministry sends a fresh welcome link, and the person carries on from the new phone.</p></details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/"><img src="icon.svg" alt="">Timothy</a>
+        <p class="about">A helper for every missionary. Open source under the GNU Affero General Public License.</p>
+      </div>
+      <div><h4>Tim</h4><ul><li><a href="/#ask">How it works</a></li><li><a href="/#today">Today and next</a></li><li><a href="/#film">The film</a></li></ul></div>
+      <div><h4>For you</h4><ul><li><a href="/who#missionaries">Missionaries</a></li><li><a href="/who#churches">Churches</a></li><li><a href="/who#organizations">Sending organizations</a></li><li><a href="/who#developers">Developers</a></li></ul></div>
+      <div><h4>Trust</h4><ul><li><a href="/security">Security</a></li><li><a href="/built">How it's built</a></li><li><a href="https://github.com/project-timothy/engine" target="_blank" rel="noopener">The engine on GitHub</a></li><li><a href="https://github.com/project-timothy/engine/blob/main/LICENSE" target="_blank" rel="noopener">License</a></li></ul></div>
+    </div>
+    <div class="footer-base"><span>&copy; 2026 Project Timothy</span><span>Romans 10:15</span></div>
+  </div>
+</footer>
+
+</body>
+</html>
