@@ -11,14 +11,15 @@ from pathlib import Path
 
 from PIL import Image
 
-PICTURES = [  # site name, raw name
-    ("earth", "cover-earth"), ("desk", "desk"), ("andes", "road-andes"),
-    ("just-ask", "just-ask"), ("table", "micah-table"), ("walk", "ask-walk"),
-    ("church", "sender-church"), ("revival", "sender-org"), ("house-church", "sender-solo"),
-    ("train", "train"), ("door", "door"), ("track", "track"), ("feet", "feet"),
-    ("harvest", "harvest"), ("junction", "junction"), ("rooms", "rooms"), ("givers", "givers"),
-    ("hq-finance", "hq-finance"), ("board", "board"), ("developer", "developer"),
-    ("receipt", "receipt"),
+PICTURES = [  # site name, raw name (the deck folder holds cover-earth; the site folder holds the rest)
+    ("earth", "cover-earth"),
+    ("office-dawn", "office-dawn"), ("field-days", "field-days"), ("receipt", "receipt"),
+    ("sending-church", "sending-church"), ("house-church", "house-church"), ("tent-prayer", "tent-prayer"),
+    ("dinner-table", "dinner-table"), ("path-walk", "path-walk"), ("pastors-break", "pastors-break"),
+    ("givers", "givers"), ("hq-finance", "hq-finance"), ("board", "board"), ("developer", "developer"),
+    ("build-team", "build-team"), ("handbook", "handbook"), ("harvest-hands", "harvest-hands"),
+    ("leaders", "leaders"), ("server-closet", "server-closet"), ("own-room", "own-room"),
+    ("count-check", "count-check"),
 ]
 
 
