@@ -19,13 +19,16 @@
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="tokens.css">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add("js")</script>
+<script src="site.js" defer></script>
 </head>
 <body>
 
 <header class="site">
   <div class="wrap nav">
     <a class="brand" href="/"><img src="icon.svg" alt="">Timothy</a>
-    <nav class="nav-links">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span><span class="sr">Menu</span></button>
+    <nav class="nav-links" id="site-nav" aria-label="Main">
       <a href="/who">Who Tim serves</a>
       <a href="/built">How it's built</a>
       <a href="/security" aria-current="page">Security</a>
@@ -94,7 +97,7 @@
         <h2>Easy for the missionary. Hard for anyone else.</h2>
         <p>Missionaries sign in from airports, buses, and borrowed Wi-Fi. So there are no passwords at all.</p>
       </div>
-      <div class="tiles">
+      <div class="tiles lines">
         <div class="tile"><h3>A passkey on the phone</h3><p>The phone's own Face ID or fingerprint opens Tim. The secret never leaves the phone and can't be phished onto another site.</p></div>
         <div class="tile"><h3>Or a link in the mail</h3><p>A sign-in link mailed to the one address the ministry has on file, with a number to match. Each kind of mail is limited per hour, and wrong guesses pause only the guessing.</p></div>
         <div class="tile"><h3>A note for every new door</h3><p>Every new phone or AI connected to a person's account mails them a note, with one button that cuts that connection off. A second phone added later also tells the ministry's overseers.</p></div>
@@ -160,7 +163,7 @@
 
   <section class="plain">
     <div class="wrap">
-      <div class="tiles">
+      <div class="tiles lines">
         <div class="tile"><h3>Small houses</h3><p>A shared server holds about fifty small ministries at most. A sending organization gets a server of its own.</p></div>
         <div class="tile"><h3>Keys stay outside the room</h3><p>The keys for the AI service and for mail sit with the server, each readable by one service, never by a ministry's room.</p></div>
         <div class="tile"><h3>Only the front door is open</h3><p>From outside, a server answers encrypted web traffic and administrator logins by key, and nothing else. Password logins are off.</p></div>

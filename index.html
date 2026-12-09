@@ -24,13 +24,16 @@
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="tokens.css">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add("js")</script>
+<script src="site.js" defer></script>
 </head>
 <body>
 
 <header class="site">
   <div class="wrap nav">
     <a class="brand" href="/"><img src="icon.svg" alt="">Timothy</a>
-    <nav class="nav-links">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span><span class="sr">Menu</span></button>
+    <nav class="nav-links" id="site-nav" aria-label="Main">
       <a href="/who">Who Tim serves</a>
       <a href="/built">How it's built</a>
       <a href="/security">Security</a>
@@ -49,7 +52,7 @@
         <h1>A helper for every missionary.</h1>
         <p class="lede">Tim keeps the books, the receipts, the reports, and the deadlines, so the people God sends get more days in the field.</p>
         <div class="ctas">
-          <a class="btn btn-gold" href="#film">Watch the one-minute film</a>
+          <a class="btn btn-gold" href="#film">Watch the one-minute film <span class="arr" aria-hidden="true">&rarr;</span></a>
           <a class="btn btn-outline" href="#ask">See how it works</a>
         </div>
         <p class="fineprint"><span>Open source</span><span>Free to run</span><span>Never holds funds</span><span>Takes nothing out of any gift</span></p>
@@ -59,7 +62,7 @@
 
   <section class="plain" id="story">
     <div class="wrap split">
-      <figure><img src="img/office-dawn.jpg" alt="Before sunrise, an engineer at a small home-office desk ticks down a printed month-end page, a stack of receipts beside him." loading="lazy"></figure>
+      <figure class="framed"><img src="img/office-dawn.jpg" alt="Before sunrise, an engineer at a small home-office desk ticks down a printed month-end page, a stack of receipts beside him." loading="lazy"></figure>
       <div class="prose">
         <div class="kicker">How Tim started</div>
         <h2>It started with my company's books.</h2>
@@ -87,19 +90,33 @@
 
   <section class="plain" id="ask">
     <div class="wrap split flip">
-      <div class="chat" aria-label="A sample conversation with Tim">
-        <div class="bubble you">Just paid 85 soles for the bus to Cusco for the team.</div>
-        <div class="bubble tim"><div class="who"><span class="dot"></span>Tim</div>Got it: 85.00 soles, about $22.70, bus fare for the team trip. Want to add the ticket photo now or later?</div>
-        <div class="bubble you">What's waiting on me?</div>
-        <div class="bubble tim"><div class="who"><span class="dot"></span>Tim</div>One thing. Your November report is ready to read. Everything ties to the bank. Say yes and it goes to your overseer.</div>
-        <p class="chat-caption">A sample of how a conversation with Tim reads.</p>
-      </div>
-      <div>
+      <figure class="ask-scene">
+        <img src="img/receipt.jpg" alt="At a market cafe table, a missionary photographs a paper receipt with his phone as the owner brings his change." loading="lazy">
+        <div class="phone" aria-label="A sample conversation with Tim on a phone" role="group">
+          <div class="phone-screen">
+            <div class="status" aria-hidden="true">
+              <span>9:41</span>
+              <span class="island"></span>
+              <span><svg viewBox="0 0 18 11"><rect x="0" y="7" width="3" height="4" rx="1" fill="currentColor"/><rect x="5" y="5" width="3" height="6" rx="1" fill="currentColor"/><rect x="10" y="2.5" width="3" height="8.5" rx="1" fill="currentColor"/><rect x="15" y="0" width="3" height="11" rx="1" fill="currentColor"/></svg><svg viewBox="0 0 16 11"><path d="M8 2.2c2.3 0 4.4.9 6 2.4l1.2-1.3A10.4 10.4 0 0 0 8 .4 10.4 10.4 0 0 0 .8 3.3L2 4.6a8.6 8.6 0 0 1 6-2.4Zm0 3.6c1.3 0 2.5.5 3.4 1.3l1.2-1.3A6.8 6.8 0 0 0 8 4a6.8 6.8 0 0 0-4.6 1.8l1.2 1.3c.9-.8 2.1-1.3 3.4-1.3Zm0 3.6c.4 0 .8.1 1.1.4L8 11 6.9 9.8c.3-.3.7-.4 1.1-.4Z" fill="currentColor"/></svg><svg viewBox="0 0 25 11"><rect x="0.5" y="0.5" width="21" height="10" rx="3" fill="none" stroke="currentColor" opacity="0.45"/><rect x="2" y="2" width="16" height="7" rx="1.6" fill="currentColor"/><rect x="22.6" y="3.6" width="1.6" height="3.8" rx="0.8" fill="currentColor" opacity="0.45"/></svg></span>
+            </div>
+            <div class="app-head"><span class="dot" aria-hidden="true"></span><b>Tim</b></div>
+            <div class="chat">
+              <div class="bubble you">Just paid 85 soles for the bus to Cusco for the team.</div>
+              <div class="bubble tim"><div class="who"><span class="dot"></span>Tim</div>Got it: 85.00 soles, about $22.70, bus fare for the team trip. Want to add the ticket photo now or later?</div>
+              <div class="bubble you">What's waiting on me?</div>
+              <div class="bubble tim"><div class="who"><span class="dot"></span>Tim</div>One thing. Your November report is ready to read. Everything ties to the bank. Say yes and it goes to your overseer.</div>
+            </div>
+            <div class="composer" aria-hidden="true"><span>Ask Tim</span><span class="send">&uarr;</span></div>
+            <div class="home" aria-hidden="true"></div>
+          </div>
+        </div>
+        <figcaption>A sample of how a conversation with Tim reads.</figcaption>
+      </figure>
+      <div class="big-copy">
         <div class="kicker">Just ask</div>
         <h2>One place to ask. Nothing to learn.</h2>
-        <p style="font-size:19px">Receipts, miles, taxes, thank-you letters, the month's report. A missionary says what happened, in their own words, from a phone or a computer. Tim keeps the record and says what's next.</p>
-        <p style="font-size:19px;color:var(--tm-text-2)">There's nothing to install, no screens to learn, and no categories to memorize. Tim asks a question when he needs one, and only then.</p>
-        <figure style="margin:28px 0 0"><img src="img/receipt.jpg" alt="A missionary photographs a paper receipt with his phone at a market cafe table." loading="lazy" style="border-radius:var(--tm-radius-card)"></figure>
+        <p>Receipts, miles, taxes, thank-you letters, the month's report. A missionary says what happened, in their own words, from a phone or a computer. Tim keeps the record and says what's next.</p>
+        <p class="muted">There's nothing to install, no screens to learn, and no categories to memorize. Tim asks a question when he needs one, and only then.</p>
       </div>
     </div>
   </section>
@@ -111,7 +128,7 @@
         <h2>Tim listens. Code counts. You say yes.</h2>
         <p>Tim is friendly and patient, and he's careful in the places where care matters. The AI talks; the arithmetic and the permissions belong to plain code that anyone can read.</p>
       </div>
-      <div class="steps">
+      <div class="steps flow">
         <div class="step"><div class="n">1</div><h3>Tim listens.</h3><p>Say what happened, in your own words. A photo of a receipt, a sentence about a trip, a question about the month.</p></div>
         <div class="step"><div class="n">2</div><h3>Code counts.</h3><p>To the penny, in any currency. The AI never invents a number and never writes to the books on its own.</p></div>
         <div class="step"><div class="n">3</div><h3>You say yes.</h3><p>Then it's final. Every entry, report, and approval waits for the right person's yes.</p></div>
@@ -120,7 +137,7 @@
     </div>
   </section>
 
-  <section class="plain" id="film">
+  <section class="plain ink" id="film">
     <div class="wrap narrow">
       <div class="head center">
         <div class="kicker">Meet Tim</div>
@@ -176,7 +193,7 @@
         <h2>Three kinds of sender. One helper.</h2>
         <p>Whoever sends a missionary, Tim fits the way they already work.</p>
       </div>
-      <div class="cards">
+      <div class="cards overlay">
         <a class="card tall" href="/who#on-their-own"><img src="img/house-church.jpg" alt="A house church praying together on a living room floor." loading="lazy"><div class="body"><h3>A missionary on their own</h3><p>Tim keeps the books, the donor thank-yous, and the tax picture for one family with no office behind them.</p><span class="more">For missionaries</span></div></a>
         <a class="card tall" href="/who#churches"><img src="img/sending-church.jpg" alt="A congregation lays hands on a young missionary family kneeling at the altar rail, praying over them before they leave for the field." loading="lazy"><div class="body"><h3>A sending church</h3><p>A missions committee sees each month in plain words, and says yes where its own rules ask it to.</p><span class="more">For churches</span></div></a>
         <a class="card tall" href="/who#organizations"><img src="img/tent-prayer.jpg" alt="At a night tent meeting, a pastor and a missionary pray with an elderly woman." loading="lazy"><div class="body"><h3>A sending organization</h3><p>Your forms, your handbook, your approval levels. The office stays the same size as the field grows.</p><span class="more">For sending organizations</span></div></a>
@@ -190,7 +207,7 @@
         <div class="kicker">Luke 16:10</div>
         <h2>Faithful in the little things.</h2>
       </div>
-      <div class="tiles">
+      <div class="tiles stats">
         <div class="tile"><div class="num">Since spring</div><h3>Proven on real books</h3><p>The engine under Tim has kept a real company's books every night since spring 2026.</p></div>
         <div class="tile"><div class="num">Yours</div><h3>Your records stay yours</h3><p>A ministry owns every record. Tim's AI is barred from training on them, and the books leave with you if you go.</p></div>
         <div class="tile"><div class="num">0%</div><h3>Nothing out of any gift</h3><p>Tim never holds funds and takes no percentage of any gift, ever.</p></div>
@@ -230,15 +247,15 @@
         <h2>How people can help.</h2>
         <p>Iron sharpens iron. The best ideas win, whoever brings them.</p>
       </div>
-      <div class="cards four">
+      <div class="cards four soft">
         <div class="card"><img src="img/dinner-table.jpg" alt="A missionary couple at dinner with a Oaxacan family of three generations, everyone laughing at the grandmother's story." loading="lazy"><div class="body"><h3>Missionaries</h3><p>Tell us about one real month: what you filed, what you chased, what you put off. An hour of that shapes Tim more than anything else.</p></div></div>
         <div class="card"><img src="img/hq-finance.jpg" alt="Two finance staff at a sending office go over a printed monthly report." loading="lazy"><div class="body"><h3>Sending organizations</h3><p>Try Tim for one season with a handful of missionaries. We measure the hours given back to the field.</p></div></div>
         <div class="card"><img src="img/board.jpg" alt="A church missions committee listens as one member reads the month's page." loading="lazy"><div class="body"><h3>Churches</h3><p>Host Tim for the missionaries you send. One technically minded member is enough.</p></div></div>
         <div class="card"><img src="img/developer.jpg" alt="A volunteer developer works at a kitchen table early in the morning." loading="lazy"><div class="body"><h3>Developers</h3><p>Build a car: a form, an adapter to a system we haven't met, a translation, a test.</p></div></div>
       </div>
       <div class="cta-row">
-        <a class="btn btn-primary" href="https://github.com/project-timothy" target="_blank" rel="noopener">Start on GitHub</a>
-        <a class="btn" style="border-color:var(--tm-rule)" href="/who">Find your part</a>
+        <a class="btn btn-primary" href="https://github.com/project-timothy" target="_blank" rel="noopener">Start on GitHub <span class="arr" aria-hidden="true">&rarr;</span></a>
+        <a class="btn btn-quiet" href="/who">Find your part</a>
       </div>
     </div>
   </section>

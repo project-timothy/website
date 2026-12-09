@@ -12,7 +12,8 @@ at clean addresses (`/who`, `/built`, `/security`).
 
 ## Editing
 
-The pages share `style.css`. Preview with `python3 -m http.server 8817 --bind 127.0.0.1`
+The pages share `style.css` and `site.js` (the phone menu, the header's shadow, and a scroll reveal that
+stays still for anyone who asks their device for less motion; every page reads with JavaScript off). Preview with `python3 -m http.server 8817 --bind 127.0.0.1`
 and open `http://127.0.0.1:8817/index.html` (the clean addresses work only on Vercel,
 so open the `.html` files locally).
 
