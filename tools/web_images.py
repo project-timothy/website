@@ -13,7 +13,8 @@ from PIL import Image
 
 PICTURES = [  # site name, raw name (the deck folder holds cover-earth; the site folder holds the rest)
     ("earth", "cover-earth"),
-    ("office-dawn", "office-dawn"), ("field-days", "field-days"), ("receipt", "receipt"),
+    ("setup-night", "setup-night"), ("books-check", "books-check"),
+    ("field-days", "field-days"), ("receipt", "receipt"),
     ("sending-church", "sending-church"), ("house-church", "house-church"), ("tent-prayer", "tent-prayer"),
     ("dinner-table", "dinner-table"), ("path-walk", "path-walk"), ("pastors-break", "pastors-break"),
     ("givers", "givers"), ("hq-finance", "hq-finance"), ("board", "board"), ("developer", "developer"),

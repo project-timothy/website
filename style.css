@@ -218,6 +218,8 @@ section.ink .head p { color: #B9C1D4; }
   border-radius: var(--tm-radius-panel); background: color-mix(in srgb, var(--tm-lamp) 22%, transparent);
 }
 .split figure.framed img { aspect-ratio: 4 / 5; }
+.split figure img.focus-right { object-position: 78% center; }
+.split figure img.focus-mid-right { object-position: 62% center; }
 .split figcaption { font-size: 13.5px; color: var(--tm-text-2); margin-top: 12px; }
 .prose p { font-size: 19px; line-height: 1.65; }
 .prose p.lead { font-family: var(--tm-font-editorial); font-size: clamp(22px, 2.2vw, 26px); line-height: 1.42; letter-spacing: -0.005em; }
@@ -254,10 +256,11 @@ section.ink .head p { color: #B9C1D4; }
 .note strong { color: var(--tm-text); }
 
 /* ---------- Just ask: the phone ---------- */
-/* the photo and the phone share one grid cell, so the figure is always as tall as the taller of them */
-.ask-scene { margin: 0; display: grid; grid-template-areas: "scene" "cap"; }
-.split .ask-scene > img { grid-area: scene; justify-self: start; align-self: center; width: 64%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 22% center; border-radius: 22px; box-shadow: var(--shadow-md); }
-.ask-scene .phone { grid-area: scene; justify-self: end; align-self: center; position: relative; }
+/* the photo and the phone stand side by side, the photo as tall as the phone (Derrick 12/9: the phone never covers the picture) */
+#ask .split { grid-template-columns: 0.85fr 1.15fr; }
+.ask-scene { margin: 0; display: grid; grid-template-columns: 1fr auto; grid-template-areas: "photo phone" "cap cap"; column-gap: 22px; }
+.split .ask-scene > img { grid-area: photo; width: 100%; height: 100%; min-height: 0; aspect-ratio: auto; object-fit: cover; object-position: 22% center; border-radius: 22px; box-shadow: var(--shadow-md); }
+.ask-scene .phone { grid-area: phone; align-self: center; position: relative; }
 .ask-scene figcaption { grid-area: cap; font-size: 13px; color: var(--tm-text-2); margin-top: 14px; }
 
 .phone {
@@ -477,7 +480,6 @@ footer { padding: 72px 0 40px; background: var(--tm-surface); border-top: 1px so
 @media (max-width: 1040px) {
   .cards.four, .tiles.four { grid-template-columns: repeat(2, 1fr); }
   .footer-grid { grid-template-columns: 1fr 1fr; }
-  .ask-scene > img { width: 68%; }
   .phone { width: 270px; }
 }
 @media (max-width: 860px) {
@@ -522,10 +524,11 @@ footer { padding: 72px 0 40px; background: var(--tm-surface); border-top: 1px so
   .cards.overlay .card { min-height: 440px; }
   .layer { grid-template-columns: 1fr; gap: 8px; padding: 22px; }
   .prose p, .big-copy p { font-size: 18px; }
-  .ask-scene { grid-template-areas: "scene" "phone" "cap"; }
-  .split .ask-scene > img { width: 100%; aspect-ratio: 4 / 3; }
+  #ask .split { grid-template-columns: 1fr; }
+  .ask-scene { grid-template-columns: 1fr; grid-template-areas: "photo" "phone" "cap"; }
+  .split .ask-scene > img { height: auto; aspect-ratio: 4 / 3; }
   .split .ask-scene > img { object-position: 20% 30%; }
-  .ask-scene .phone { grid-area: phone; justify-self: center; margin-top: -48px; }
+  .ask-scene .phone { justify-self: center; margin-top: 24px; }
   .ask-scene figcaption { text-align: center; }
   .car { margin-right: 0; flex-basis: 40%; }
   .car:not(:last-child)::after { display: none; }
