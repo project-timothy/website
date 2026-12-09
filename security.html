@@ -116,7 +116,7 @@
         <h2>A yes can't be borrowed.</h2>
         <p>Each ministry sets its own dollar line and its own levels of approvers. At or under the line, the person's word decides: "yes, that was the team's bus fare." Above it, Tim sends the named approver a yes page, and the approver taps it with their own Face ID or opens their own emailed yes.</p>
         <p>Nobody can say yes in another person's name: not an AI, not a forwarded link, not someone else signed in on the same computer. Eighteen of our written attacks try exactly that, every time the code changes.</p>
-        <p style="color:var(--tm-text-2)">And a yes still moves no money. It makes the record final; a person at the ministry pays from its own bank.</p>
+        <p class="muted">And a yes still moves no money. It makes the record final; a person at the ministry pays from its own bank.</p>
       </div>
     </div>
   </section>
@@ -181,7 +181,7 @@
         <h2>Sealed every night. Proven by putting one back.</h2>
         <p>Every night each ministry's books, settings, and conversations with Tim are copied. On our shared servers the copy is sealed with a key whose private half never sits on the server. Every morning a machine elsewhere pulls the copy away, using a key that can do that one thing and nothing else.</p>
         <p>A backup only counts if it comes back. So we drilled it: a real ministry's newest backup, put back on a brand-new server, with every count compared to the original. Every count matched.</p>
-        <p style="color:var(--tm-text-2)">An outside check knocks on every server every five minutes, and a person hears about it after two misses.</p>
+        <p class="muted">An outside check knocks on every server every five minutes, and a person hears about it after two misses.</p>
       </div>
       <figure><img src="img/count-check.jpg" alt="Two church volunteers check one printed list against another, line by line." loading="lazy"></figure>
     </div>
@@ -200,7 +200,7 @@
         <div class="tile"><div class="num">13</div><h3>Someone else's books</h3><p>Reading or writing across the wall.</p></div>
         <div class="tile"><div class="num">12</div><h3>Bad files</h3><p>Booby-trapped photos, statements, and documents.</p></div>
       </div>
-      <div class="tiles two" style="margin-top:22px">
+      <div class="tiles two gap-top">
         <div class="tile"><div class="num">9</div><h3>Hidden instructions</h3><p>Orders tucked into a receipt, an email, or a bank line, trying to talk the AI into misbehaving.</p></div>
         <div class="tile"><div class="num">Weekly</div><h3>A fresh round, on purpose</h3><p>Every Sunday an automated attacker, briefed as an authorized tester, takes another run at a fresh copy of Tim, and every package Tim depends on is checked for known flaws.</p></div>
       </div>
@@ -213,9 +213,9 @@
       <div class="panel">
         <div class="kicker">What's still open</div>
         <h2>Honest about the work left.</h2>
-        <p style="max-width:66ch">Tim is early, and we'd rather tell you what's unfinished than have you find it. Before Tim opens to ministries broadly, an independent reviewer from outside the project will test the servers and the sign-in against our written threat model. The questions we've marked for that reviewer are the hard ones: how much an email inbox should be trusted, and when a new AI connection should need Face ID.</p>
+        <p class="measure">Tim is early, and we'd rather tell you what's unfinished than have you find it. Before Tim opens to ministries broadly, an independent reviewer from outside the project will test the servers and the sign-in against our written threat model. The questions we've marked for that reviewer are the hard ones: how much an email inbox should be trusted, and when a new AI connection should need Face ID.</p>
         <div class="tiles two">
-          <div class="tile"><h3>Found something?</h3><p>Report it privately through the engine's <a href="https://github.com/project-timothy/engine/security" style="color:#E3B563">GitHub security page</a>. A maintainer acknowledges every report within a week.</p></div>
+          <div class="tile"><h3>Found something?</h3><p>Report it privately through the engine's <a href="https://github.com/project-timothy/engine/security">GitHub security page</a>. A maintainer acknowledges every report within a week.</p></div>
           <div class="tile"><h3>Read the code</h3><p>The engine is public. Your own technology people can read every line that counts a dollar or checks a permission.</p></div>
         </div>
       </div>
@@ -225,7 +225,7 @@
   <section class="plain">
     <div class="wrap">
       <div class="head center"><h2>Questions from finance and technology teams.</h2></div>
-      <div class="faq" style="margin:0 auto">
+      <div class="faq centered">
         <details><summary>Can we run Tim on our own servers?</summary><p>Yes. The engine is public under the GNU Affero General Public License, and it runs on an ordinary Linux server. Your records then never touch ours.</p></details>
         <details><summary>If you run it for us, who at Project Timothy can reach our books?</summary><p>The small team that runs the servers could, as with any host. If that circle is too wide for you, run Tim yourselves; nothing is lost.</p></details>
         <details><summary>Can we get our records out?</summary><p>Any time. Tim produces the month's page, a full export for your accountant, and a packed copy of the whole ministry that moves to another server with every count checked.</p></details>

@@ -27,6 +27,22 @@
     window.addEventListener("scroll", onScroll, { passive: true });
   }
 
+  // the film: a clean poster with one play button; the browser's own controls arrive once it plays
+  document.querySelectorAll(".film").forEach(function (film) {
+    var video = film.querySelector("video");
+    var play = film.querySelector(".play");
+    if (!video || !play) return;
+    video.removeAttribute("controls");
+    play.hidden = false;
+    play.addEventListener("click", function () {
+      video.setAttribute("controls", "");
+      play.remove();
+      var started = video.play();
+      if (started && started.catch) started.catch(function () {});
+      video.focus();
+    });
+  });
+
   var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (still || !("IntersectionObserver" in window)) return;
   var blocks = document.querySelectorAll(
